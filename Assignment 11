@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-11</title>
+</head>
+<body>
+        <a href="#main content">Skip to main content</a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#help">Help</a>
+    </nav>
+
+    <main id="main-content">
+        <h1>Assessible Page</h1>
+        <div>
+            <img src="photo.jpg" alt="Descriptive text for the image" length="200" width="300">
+            <button type="button" aria-label="close">X</button>
+        </div>
+
+        <br>
+        <form role="search">
+            <label for="search-input">Search:</label>
+            <input type="text" id="search-inout" name="search">
+        </form>
+    </main>
+</body>
+</html>
