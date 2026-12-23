@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment-3</title>  
+      <style>
+        .block-box {
+            background-color: lightblue;
+            margin-bottom: 5px;
+            padding: 2px;
+        }
+        .inline-box {
+            background-color: lightgreen;
+            padding: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="block-box ">Block 1</div>
+    <div class="block-box">Block 2</div>
+    <span class="inline-box">Inline 1</span>
+    <span class="inline-box">Inline 2</span>
+    <span class="inline-box">Inline 3</span>
+    
+    
+</body>
+</html>
